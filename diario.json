@@ -1,0 +1,756 @@
+{
+ "dias": {
+  "2026-11-20": {
+   "clinalta": [
+    3,
+    3,
+    2337
+   ],
+   "clinalta-video": [
+    3,
+    3,
+    1899
+   ],
+   "escrituro": [
+    3,
+    3,
+    2157
+   ],
+   "citacerta": [
+    3,
+    3,
+    2314
+   ],
+   "atendimento": [
+    3,
+    3,
+    2650
+   ],
+   "site-clinalta": [
+    3,
+    3,
+    3538
+   ],
+   "site-escrituro": [
+    3,
+    3,
+    4229
+   ],
+   "site-citacerta": [
+    3,
+    3,
+    3406
+   ],
+   "site-asset": [
+    3,
+    3,
+    3760
+   ]
+  },
+  "2026-11-21": {
+   "clinalta": [
+    4,
+    4,
+    2836
+   ],
+   "clinalta-video": [
+    4,
+    4,
+    2470
+   ],
+   "escrituro": [
+    4,
+    4,
+    2882
+   ],
+   "citacerta": [
+    4,
+    4,
+    3079
+   ],
+   "atendimento": [
+    4,
+    4,
+    3417
+   ],
+   "site-clinalta": [
+    4,
+    4,
+    4584
+   ],
+   "site-escrituro": [
+    4,
+    4,
+    5475
+   ],
+   "site-citacerta": [
+    4,
+    4,
+    4413
+   ],
+   "site-asset": [
+    4,
+    4,
+    4860
+   ]
+  },
+  "2026-11-22": {
+   "clinalta": [
+    4,
+    4,
+    3884
+   ],
+   "clinalta-video": [
+    4,
+    4,
+    3013
+   ],
+   "escrituro": [
+    4,
+    4,
+    3472
+   ],
+   "citacerta": [
+    4,
+    4,
+    3644
+   ],
+   "atendimento": [
+    4,
+    4,
+    4272
+   ],
+   "site-clinalta": [
+    4,
+    4,
+    5382
+   ],
+   "site-escrituro": [
+    4,
+    4,
+    6496
+   ],
+   "site-citacerta": [
+    4,
+    4,
+    5367
+   ],
+   "site-asset": [
+    4,
+    4,
+    5692
+   ]
+  },
+  "2026-11-23": {
+   "clinalta": [
+    2,
+    2,
+    1612
+   ],
+   "clinalta-video": [
+    2,
+    2,
+    1291
+   ],
+   "escrituro": [
+    2,
+    2,
+    1440
+   ],
+   "citacerta": [
+    2,
+    2,
+    1444
+   ],
+   "atendimento": [
+    2,
+    2,
+    1643
+   ],
+   "site-clinalta": [
+    2,
+    2,
+    2271
+   ],
+   "site-escrituro": [
+    2,
+    2,
+    2784
+   ],
+   "site-citacerta": [
+    2,
+    2,
+    2231
+   ],
+   "site-asset": [
+    2,
+    2,
+    2318
+   ]
+  },
+  "2026-11-24": {
+   "clinalta": [
+    3,
+    3,
+    2575
+   ],
+   "clinalta-video": [
+    3,
+    3,
+    7758
+   ],
+   "escrituro": [
+    3,
+    3,
+    3352
+   ],
+   "citacerta": [
+    3,
+    3,
+    2941
+   ],
+   "atendimento": [
+    3,
+    3,
+    4235
+   ],
+   "site-clinalta": [
+    3,
+    3,
+    3776
+   ],
+   "site-escrituro": [
+    3,
+    3,
+    4741
+   ],
+   "site-citacerta": [
+    3,
+    3,
+    3502
+   ],
+   "site-asset": [
+    3,
+    3,
+    3797
+   ]
+  },
+  "2026-11-25": {
+   "clinalta": [
+    3,
+    3,
+    2244
+   ],
+   "clinalta-video": [
+    3,
+    3,
+    1958
+   ],
+   "escrituro": [
+    3,
+    3,
+    2065
+   ],
+   "citacerta": [
+    3,
+    3,
+    2252
+   ],
+   "atendimento": [
+    3,
+    3,
+    2487
+   ],
+   "site-clinalta": [
+    3,
+    3,
+    3874
+   ],
+   "site-escrituro": [
+    3,
+    3,
+    4013
+   ],
+   "site-citacerta": [
+    3,
+    3,
+    3294
+   ],
+   "site-asset": [
+    3,
+    3,
+    3617
+   ]
+  },
+  "2026-11-26": {
+   "clinalta": [
+    2,
+    2,
+    1772
+   ],
+   "clinalta-video": [
+    2,
+    2,
+    1384
+   ],
+   "escrituro": [
+    2,
+    2,
+    1612
+   ],
+   "citacerta": [
+    2,
+    2,
+    1662
+   ],
+   "atendimento": [
+    2,
+    2,
+    1980
+   ],
+   "site-clinalta": [
+    2,
+    2,
+    2890
+   ],
+   "site-escrituro": [
+    2,
+    2,
+    3096
+   ],
+   "site-citacerta": [
+    2,
+    2,
+    2504
+   ],
+   "site-asset": [
+    2,
+    2,
+    2792
+   ]
+  },
+  "2026-11-27": {
+   "clinalta": [
+    3,
+    3,
+    3272
+   ],
+   "clinalta-video": [
+    3,
+    3,
+    2466
+   ],
+   "escrituro": [
+    3,
+    3,
+    2805
+   ],
+   "citacerta": [
+    3,
+    3,
+    2978
+   ],
+   "atendimento": [
+    3,
+    3,
+    3138
+   ],
+   "site-clinalta": [
+    3,
+    3,
+    4478
+   ],
+   "site-escrituro": [
+    3,
+    3,
+    4971
+   ],
+   "site-citacerta": [
+    3,
+    3,
+    4045
+   ],
+   "site-asset": [
+    3,
+    3,
+    4184
+   ]
+  },
+  "2026-11-28": {
+   "clinalta": [
+    4,
+    4,
+    4502
+   ],
+   "clinalta-video": [
+    4,
+    4,
+    3196
+   ],
+   "escrituro": [
+    4,
+    4,
+    3395
+   ],
+   "citacerta": [
+    4,
+    4,
+    3409
+   ],
+   "atendimento": [
+    4,
+    4,
+    3940
+   ],
+   "site-clinalta": [
+    4,
+    4,
+    5963
+   ],
+   "site-escrituro": [
+    4,
+    4,
+    6452
+   ],
+   "site-citacerta": [
+    4,
+    4,
+    5068
+   ],
+   "site-asset": [
+    4,
+    4,
+    5471
+   ]
+  },
+  "2026-11-29": {
+   "clinalta": [
+    3,
+    3,
+    2677
+   ],
+   "clinalta-video": [
+    3,
+    3,
+    2090
+   ],
+   "escrituro": [
+    3,
+    3,
+    2288
+   ],
+   "citacerta": [
+    3,
+    3,
+    2277
+   ],
+   "atendimento": [
+    3,
+    3,
+    2464
+   ],
+   "site-clinalta": [
+    3,
+    3,
+    4017
+   ],
+   "site-escrituro": [
+    3,
+    3,
+    4239
+   ],
+   "site-citacerta": [
+    3,
+    3,
+    3290
+   ],
+   "site-asset": [
+    3,
+    3,
+    3881
+   ]
+  },
+  "2026-11-30": {
+   "clinalta": [
+    2,
+    2,
+    1536
+   ],
+   "clinalta-video": [
+    2,
+    2,
+    1233
+   ],
+   "escrituro": [
+    2,
+    2,
+    1404
+   ],
+   "citacerta": [
+    2,
+    2,
+    1517
+   ],
+   "atendimento": [
+    2,
+    2,
+    1670
+   ],
+   "site-clinalta": [
+    2,
+    2,
+    2597
+   ],
+   "site-escrituro": [
+    2,
+    2,
+    2751
+   ],
+   "site-citacerta": [
+    2,
+    2,
+    2233
+   ],
+   "site-asset": [
+    2,
+    2,
+    2757
+   ]
+  },
+  "2026-12-01": {
+   "clinalta": [
+    1,
+    1,
+    701
+   ],
+   "clinalta-video": [
+    1,
+    1,
+    541
+   ],
+   "escrituro": [
+    1,
+    1,
+    545
+   ],
+   "citacerta": [
+    1,
+    1,
+    651
+   ],
+   "atendimento": [
+    1,
+    1,
+    653
+   ],
+   "site-clinalta": [
+    1,
+    1,
+    1108
+   ],
+   "site-escrituro": [
+    1,
+    1,
+    1105
+   ],
+   "site-citacerta": [
+    1,
+    1,
+    897
+   ],
+   "site-asset": [
+    1,
+    1,
+    963
+   ]
+  },
+  "2026-12-02": {
+   "clinalta": [
+    1,
+    1,
+    842
+   ],
+   "clinalta-video": [
+    1,
+    1,
+    767
+   ],
+   "escrituro": [
+    1,
+    1,
+    905
+   ],
+   "citacerta": [
+    1,
+    1,
+    954
+   ],
+   "atendimento": [
+    1,
+    1,
+    1123
+   ],
+   "site-clinalta": [
+    1,
+    1,
+    1657
+   ],
+   "site-escrituro": [
+    1,
+    1,
+    1813
+   ],
+   "site-citacerta": [
+    1,
+    1,
+    1481
+   ],
+   "site-asset": [
+    1,
+    1,
+    1806
+   ]
+  },
+  "2026-12-03": {
+   "clinalta": [
+    1,
+    1,
+    1078
+   ],
+   "clinalta-video": [
+    1,
+    1,
+    612
+   ],
+   "escrituro": [
+    1,
+    1,
+    638
+   ],
+   "citacerta": [
+    1,
+    1,
+    764
+   ],
+   "atendimento": [
+    1,
+    1,
+    900
+   ],
+   "site-clinalta": [
+    1,
+    1,
+    1252
+   ],
+   "site-escrituro": [
+    1,
+    1,
+    1386
+   ],
+   "site-citacerta": [
+    1,
+    1,
+    1120
+   ],
+   "site-asset": [
+    1,
+    1,
+    1361
+   ]
+  },
+  "2026-12-04": {
+   "clinalta": [
+    3,
+    3,
+    3336
+   ],
+   "clinalta-video": [
+    3,
+    3,
+    2342
+   ],
+   "escrituro": [
+    3,
+    3,
+    2488
+   ],
+   "citacerta": [
+    3,
+    3,
+    2536
+   ],
+   "atendimento": [
+    3,
+    3,
+    2935
+   ],
+   "site-clinalta": [
+    3,
+    3,
+    4417
+   ],
+   "site-escrituro": [
+    3,
+    3,
+    4891
+   ],
+   "site-citacerta": [
+    3,
+    3,
+    3924
+   ],
+   "site-asset": [
+    3,
+    3,
+    4852
+   ]
+  },
+  "2026-12-05": {
+   "clinalta": [
+    2,
+    2,
+    1651
+   ],
+   "clinalta-video": [
+    2,
+    2,
+    1519
+   ],
+   "escrituro": [
+    2,
+    2,
+    1894
+   ],
+   "citacerta": [
+    2,
+    2,
+    1820
+   ],
+   "atendimento": [
+    2,
+    2,
+    2026
+   ],
+   "site-clinalta": [
+    2,
+    2,
+    3061
+   ],
+   "site-escrituro": [
+    2,
+    2,
+    3089
+   ],
+   "site-citacerta": [
+    2,
+    2,
+    2627
+   ],
+   "site-asset": [
+    2,
+    2,
+    3081
+   ]
+  }
+ }
+}
