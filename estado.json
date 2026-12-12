@@ -1,0 +1,60 @@
+{
+ "servicos": {
+  "clinalta": {
+   "situacao": "ok",
+   "ms": 1336,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  },
+  "clinalta-video": {
+   "situacao": "ok",
+   "ms": 621,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  },
+  "escrituro": {
+   "situacao": "ok",
+   "ms": 1033,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  },
+  "citacerta": {
+   "situacao": "ok",
+   "ms": 928,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  },
+  "atendimento": {
+   "situacao": "ok",
+   "ms": 1139,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  },
+  "site-clinalta": {
+   "situacao": "ok",
+   "ms": 1661,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  },
+  "site-escrituro": {
+   "situacao": "ok",
+   "ms": 1796,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  },
+  "site-citacerta": {
+   "situacao": "ok",
+   "ms": 1302,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  },
+  "site-asset": {
+   "situacao": "ok",
+   "ms": 1697,
+   "erro": null,
+   "desde": "2026-11-21T00:05:20.852Z"
+  }
+ },
+ "atualizadoEm": "2026-12-12T08:43:44.853Z",
+ "intervaloMinutos": 10
+}
