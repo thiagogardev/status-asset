@@ -8,7 +8,8 @@
         { "id": "clinalta-video", "nome": "Clinalta Teleconsulta", "detalhe": "Vídeo da teleconsulta", "url": "https://video.clinalta.com.br/", "espera": "OK" },
         { "id": "escrituro", "nome": "Escrituro", "detalhe": "Sistema de escritórios de contabilidade", "url": "https://app.escrituro.com.br/api/health", "espera": "ok" },
         { "id": "citacerta", "nome": "Citacerta", "detalhe": "IA para advogados", "url": "https://app.citacerta.com.br/api/health", "espera": "ok" },
-        { "id": "atendimento", "nome": "Atendimento por WhatsApp", "detalhe": "Suporte e avisos pelo WhatsApp (96304-0000)", "url": "https://atendimento.assetconsulting.com.br/api/health", "espera": "\"ok\":true" }
+        { "id": "atendimento", "nome": "Atendimento por WhatsApp", "detalhe": "Suporte e avisos pelo WhatsApp (96304-0000)", "url": "https://atendimento.assetconsulting.com.br/api/health", "espera": "\"ok\":true" },
+        { "id": "comex", "nome": "Asset Comex", "detalhe": "Inteligência de comércio exterior (demonstração)", "url": "https://demo-comex.assettecnologia.com.br/api/health", "espera": "\"ok\":true" }
       ]
     },
     {
